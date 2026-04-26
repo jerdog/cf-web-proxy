@@ -1,0 +1,21 @@
+{
+	"name": "cf-web-proxy",
+	"main": "src/index.js",
+	"compatibility_date": "2026-04-25",
+	"compatibility_flags": [
+    	"nodejs_compat"
+  	],
+	"observability": {
+		"logs": {
+		"enabled": true,
+		"invocation_logs": true
+		},
+		"traces": {
+		"enabled": true
+		}
+	},
+	"placement": {
+		// Use one of the following options (mutually exclusive):
+		"region": "aws:eu-west-2" // Explicit cloud region to run your Worker closest to - e.g. "gcp:us-east4" or "aws:us-east-1"
+	}
+}
