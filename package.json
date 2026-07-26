@@ -9,10 +9,10 @@
 		"test": "vitest"
 	},
 	"devDependencies": {
-		"@cloudflare/vitest-pool-workers": "^0.15.0",
+		"@cloudflare/vitest-pool-workers": "^0.18.8",
 		"node-addon-api": "^8.7.0",
 		"node-gyp": "^12.3.0",
 		"vitest": "~4.1.0",
-		"wrangler": "^4.85.0"
+		"wrangler": "^4.114.0"
 	}
 }
